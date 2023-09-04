@@ -1,1 +1,1 @@
-Welcome to the FanFollow wiki!
+팬팔을 개발하며 느낀 구조, 구현, Test의 고민을 정리해보았습니다.
